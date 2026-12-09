@@ -1,8 +1,8 @@
-# OpenOximeter
+# OpenOximeter - 100% vibe coded Because i'm lame and don't what to learn python rn
 
 A local-only desktop app for the **Innovo iP900BP-B** Bluetooth fingertip pulse oximeter.
 No account, no cloud: it talks to the oximeter over Bluetooth LE and keeps everything in a
-SQLite file on your computer.
+SQLite file on your computer. 
 
 * **Live view**: SpO2, pulse, respiratory rate and perfusion index, a scrolling pulse
   waveform, and a 10-minute trend chart.
