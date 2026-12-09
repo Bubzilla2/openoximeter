@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openoximeter"
+version = "0.1.0"
+description = "Local-only live logger, charts, history and export for the Innovo iP900BP-B Bluetooth pulse oximeter"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["bleak>=0.22", "PySide6>=6.6", "pyqtgraph>=0.13", "numpy", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pyinstaller"]
+
+[project.gui-scripts]
+openoximeter = "openoximeter.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
