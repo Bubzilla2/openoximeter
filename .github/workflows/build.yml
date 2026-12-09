@@ -19,8 +19,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       # The tests cover parsing, history and export, so the GUI/Bluetooth libraries are not needed.
       - run: pip install pytest matplotlib
@@ -30,8 +30,8 @@ jobs:
     needs: test
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: pip install . pyinstaller
       - name: Build
@@ -42,7 +42,7 @@ jobs:
         shell: pwsh
       - run: Compress-Archive -Path dist/OpenOximeter -DestinationPath OpenOximeter-windows.zip
         shell: pwsh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: OpenOximeter-windows
           path: OpenOximeter-windows.zip
