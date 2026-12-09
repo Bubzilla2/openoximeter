@@ -37,21 +37,8 @@ openoximeter            # or: python run_openoximeter.py
    finger back in.
 3. Click **Stop recording**. The session appears under **History**.
 
-Data lives in `%APPDATA%\OpenOximeter\history.db` (Windows),
-`~/Library/Application Support/OpenOximeter` (macOS) or `~/.local/share/OpenOximeter` (Linux).
+Data lives in `%APPDATA%\OpenOximeter\history.db` (Windows)
 
-## Windows build
-
-GitHub Actions builds `OpenOximeter-windows.zip` on every push (see the **Actions** tab ->
-latest run -> Artifacts); tag a release with `git tag v0.1.0 && git push --tags` to attach it
-to a GitHub release. Unsigned, so Windows SmartScreen may warn.
-
-## Tests
-
-```
-pip install pytest matplotlib
-python -m pytest
-```
 
 ## License
 
